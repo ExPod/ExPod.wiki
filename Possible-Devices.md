@@ -4,4 +4,4 @@ There are basically three categories of devices intended to address our requirem
 - general-purpose ARM-based system-on-chip boards: some of these meet our [[Nonfunctional Requirements]]
 - [Chromebox](http://cdn2.blocksassets.com/assets/aopen/aopen-usa-site/npr7JVqRn94Irlv/Chromebox-Mini-Spec-sheet-.pdf) or other [embedded PCs](http://industrialpc.com/product-category/industrial-embedded-computers/)
 
-Need to compare performance w.r.t. our [Functional Requirements].
+Need to compare performance w.r.t. our [[Functional Requirements]].
