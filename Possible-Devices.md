@@ -1,4 +1,5 @@
 There are basically two types of devices intended to address our requirements:
 
 - portable wifi routers with support for storage: these usually lack USB 3.0 or SATA support
-- general-purpose system-on-chip boards: some of these meet our [[Nonfunctional Requirements]]
+- general-purpose ARM-based system-on-chip boards: some of these meet our [[Nonfunctional Requirements]]
+- [Chromebox](http://cdn2.blocksassets.com/assets/aopen/aopen-usa-site/npr7JVqRn94Irlv/Chromebox-Mini-Spec-sheet-.pdf) or other [embedded PCs](http://industrialpc.com/product-category/industrial-embedded-computers/)
