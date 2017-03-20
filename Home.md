@@ -2,7 +2,7 @@ Welcome to the ExPod project wiki!
 
 # Vision
 
-The ExPod project aims to create carputer for expedition vehicles traveling to remote areas without a usable mobile data connection. It is intended to support and complement the capabilities of your user-facing mobile devices by providing cloud-like services.
+The ExPod project aims to create a carputer for expedition vehicles traveling to remote areas without a usable mobile data connection. It is intended to support and complement the capabilities of your user-facing mobile devices by providing cloud-like services.
 
 # Project Status
 
