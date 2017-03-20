@@ -1,3 +1,4 @@
+- Linux-friendly
 - MicroUSB power
 - fanless
 - Gigabit Ethernet
