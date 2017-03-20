@@ -1,0 +1,4 @@
+- MicroUSB power
+- Gigabit Ethernet
+- WiFi client and AP mode
+- SATA or USB 3.0
