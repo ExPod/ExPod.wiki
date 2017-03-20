@@ -8,4 +8,5 @@
   - suitable for deployment in harsh environments
   - ingress protection: dust, water
   - vibration/shock proof
-  - envision choice among different levels of ruggedness for vehicle-mount or fully portable deployment
+  - vehicle-mount: should be comparable to car stereo, USB adapters, etc.
+  - fully portable: need higher level of ruggedness
