@@ -9,4 +9,4 @@
   - ingress protection: dust, water
   - vibration/shock proof
   - vehicle-mount: should be comparable to car stereo, USB adapters, etc.
-  - fully portable: need higher level of ruggedness
+  - fully portable/base camp: need higher level of ruggedness
