@@ -1,1 +1,16 @@
 Welcome to the ExPod wiki!
+
+# Vision
+
+The ExPod is a carputer for expedition vehicles traveling to remote areas without a usable mobile data connection. It is intended to support and complement the capabilities of your user-facing mobile devices by providing cloud-like services.
+
+# Project Status
+
+- proof-of-concept
+  - DONE existing first-gen Raspberry Pi set up as AP
+  - TODO install media and storage services
+  - TODO test during upcoming trip to Hoosier NF
+
+# Further Information
+
+Please visit the other pages of this wiki.
