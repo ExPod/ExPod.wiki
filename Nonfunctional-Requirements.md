@@ -3,3 +3,8 @@
 - Gigabit Ethernet
 - WiFi client and AP mode
 - SATA or USB 3.0
+- sufficiently rugged
+  - suitable for deployment in harsh environments
+  - ingress protection: dust, water
+  - vibration/shock proof
+  - envision choice among different levels of ruggedness for vehicle-mount or fully portable deployment
