@@ -4,6 +4,7 @@
 - Gigabit Ethernet
 - WiFi client and AP mode
 - SATA or USB 3.0
+- optional GPS
 - sufficiently rugged
   - suitable for deployment in harsh environments
   - ingress protection: dust, water
