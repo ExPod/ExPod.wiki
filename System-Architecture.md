@@ -1,0 +1,8 @@
+- services per [[Functional Requirements]]
+  - media streaming/DLNA
+  - map server
+  - document server
+  - storage
+- Linux
+- server hardware per [[Nonfunctional Requirements]]
+- SSD
