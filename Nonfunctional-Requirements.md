@@ -1,5 +1,6 @@
 - Linux-friendly
 - MicroUSB power
+- solar-powerable
 - fanless
 - Gigabit Ethernet
 - WiFi client and AP mode
