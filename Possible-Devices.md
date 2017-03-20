@@ -6,4 +6,6 @@ There are basically three categories of devices intended to address our requirem
 
 Need to compare performance w.r.t. our [[Functional Requirements]].
 
-Proof-of-concept: existing Raspberry Pi with USB wifi adapter and USB stick
+Proof-of-concept: 
+- use existing Raspberry Pi with USB wifi adapter and USB stick
+- focus on the services in the [[Functional Requirements]]
