@@ -1,4 +1,4 @@
-Welcome to the ExPod wiki!
+Welcome to the ExPod project wiki!
 
 # Vision
 
