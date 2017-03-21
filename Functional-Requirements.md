@@ -12,3 +12,5 @@ Provide providing cloud-like services to mobile devices, including:
 - writable network storage for uploading
   - photos
   - videos
+
+Ideally, the [Transparency Principles] of distributed systems would present a coherent view of these resources, regardless of whether the device is connected to the "real" internet or ExPod's ad hoc network.
