@@ -8,7 +8,8 @@ The ExPod project aims to create a carputer for expedition vehicles traveling to
 
 - proof-of-concept
   - DONE existing first-gen Raspberry Pi set up as AP
-  - TODO install media and storage services
+  - DONE install media and storage services
+  - TODO demo to research group
   - TODO test during upcoming trip to Hoosier NF
 
 # Further Information
