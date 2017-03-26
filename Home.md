@@ -9,7 +9,7 @@ The ExPod project aims to create a carputer for expedition vehicles traveling to
 - proof-of-concept
   - DONE existing first-gen Raspberry Pi set up as AP
   - DONE install media and storage services
-  - DONE test during upcoming trip to forest preserve
+  - DONE test during upcoming trip to forest preserve - range about 25m
   - DONE replicate setup on Buffalo WZR-HP-G300NH wifi router
   - TODO demo to research group
 
