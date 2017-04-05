@@ -1,12 +1,14 @@
 - follow [these instructions](https://forum.openwrt.org/viewtopic.php?id=53014)
-- upgrade using the latest tm02 OpenWrt sysupgrade image from [here](https://downloads.openwrt.org/chaos_calmer/15.05.1/ramips/rt305x/)
 - use the LUCI web interface configure network:
   - hostname
   - WiFi SSID, security, etc.
-  - static IP address
-- configure WAN:
-  - remove eth0 from bridge
-  - add interface named wan mapped to eth0
+  - static IP address other than 192.168.1.1
+- edit LAN interface
+  - remove eth0 from lan bridge
+  - *do not uncheck bridge itself*
+- create WAN interface
+  - map to eth0
+  - DHCP client
 - we should now be able to install packages:
 
       $ opkg update
