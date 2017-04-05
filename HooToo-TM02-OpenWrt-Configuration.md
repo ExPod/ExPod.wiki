@@ -26,3 +26,8 @@
       	option	auto_mount	'1'
       	option	delay_root	'5'
       	option	check_fs	'0'
+
+  and these steps
+
+      $ /etc/init.d/fstab enable
+      $ /etc/init.d/fstab start
