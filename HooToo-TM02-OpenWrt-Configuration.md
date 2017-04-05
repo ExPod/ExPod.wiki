@@ -9,7 +9,7 @@
   - add interface named wan mapped to eth0
 - we should now be able to install packages:
 
-    $ opkg update
-    $ opkg install kmod-usb-storage
+      $ opkg update
+      $ opkg install kmod-usb-storage
 
   now we should see /dev/sd* when a USB drive is inserted
