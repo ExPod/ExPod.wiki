@@ -15,6 +15,14 @@
 - we should now be able to install packages:
 
       $ opkg update
-      $ opkg install kmod-usb2 kmod-usb-storage kmod-fs-vfat block-mount kmod-nls-cp437 kmod-nls-iso8859-1 luci-app-samba luci-app-minidlna
+      $ opkg install kmod-usb2 kmod-usb-storage kmod-fs-vfat block-mount kmod-nls-cp437 kmod-nls-iso8859-1 nano luci-app-samba luci-app-minidlna
 
-  now we should see /dev/sd* when a USB drive is inserted
+- now we can set up storage following [these instructions](https://wiki.openwrt.org/doc/uci/fstab) with this `/etc/config/fstab`
+
+      config 'global'
+      	option	anon_swap	'0'
+      	option	anon_mount	'1'
+      	option	auto_swap	'0'
+      	option	auto_mount	'1'
+      	option	delay_root	'5'
+      	option	check_fs	'0'
