@@ -11,8 +11,8 @@ The ExPod project aims to create a carputer for expedition vehicles traveling to
   - DONE install media and storage services
   - DONE test during upcoming trip to forest preserve - range about 25m
   - DONE replicate setup on [Buffalo WZR-HP-G300NH](https://wiki.openwrt.org/toh/buffalo/wzr-hp-g300h) wifi router
+  - DONE demo to research group
   - TODO figure out how to power Buffalo from 12V car outlet
-  - TODO demo to research group
 
 # Further Information
 
