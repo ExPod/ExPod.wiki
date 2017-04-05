@@ -14,6 +14,6 @@
 - we should now be able to install packages:
 
       $ opkg update
-      $ opkg install kmod-usb-storage kmod-fs-vfat block-mount kmod-nls-cp437 kmod-nls-iso8859-1 luci-app-samba luci-app-minidlna
+      $ opkg install kmod-usb2 kmod-usb-storage kmod-fs-vfat block-mount kmod-nls-cp437 kmod-nls-iso8859-1 luci-app-samba luci-app-minidlna
 
   now we should see /dev/sd* when a USB drive is inserted
