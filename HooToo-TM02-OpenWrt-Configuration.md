@@ -1,5 +1,5 @@
 - follow [these instructions](https://forum.openwrt.org/viewtopic.php?id=53014)
-- upgrade to the latest tm02 OpenWrt image from [here](https://downloads.openwrt.org/chaos_calmer/15.05.1/ramips/rt305x/)
+- upgrade using the latest tm02 OpenWrt sysupgrade image from [here](https://downloads.openwrt.org/chaos_calmer/15.05.1/ramips/rt305x/)
 - use the LUCI web interface configure network:
   - hostname
   - WiFi SSID, security, etc.
