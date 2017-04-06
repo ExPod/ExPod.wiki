@@ -38,4 +38,5 @@
 - Finally, we can set up Samba and MiniDLNA to use the auto-mounted USB drive. 
 These are automatically discoverable via mDNS.
 - **TODO**
-  - HTTP server that can coexist with LUCI
+  - HTTP server that can coexist with LUCI - might not be necessary for documents because we have Samba
+  - other services - difficult on this platform with only 600kB of flash left
