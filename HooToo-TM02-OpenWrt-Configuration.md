@@ -35,7 +35,7 @@
       $ /etc/init.d/fstab enable
       $ /etc/init.d/fstab start
 
-- Finally, we can set up Samba and MiniDLNA to use the auto-mounted USB drive.
+- Finally, we can set up Samba and MiniDLNA to use the auto-mounted USB drive. 
+These are automatically discoverable via mDNS.
 - **TODO**
-  - make these services discoverable
   - HTTP server that can coexist with LUCI
