@@ -54,4 +54,4 @@ These are automatically discoverable via mDNS.
 
 - HTTP server that can coexist with LUCI - might not be necessary for documents because we have Samba
 - other services - difficult on this platform with only 600kB of flash left - consider removing LUCI to free up space
-
+- consider using the OpenWrt build system to put together an ExPod image
