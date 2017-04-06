@@ -1,4 +1,5 @@
-- Note: Gargoyle works but there won't be enough space to install any interesting plugins. LEDE does not work (not enough RAM or flash).
+# Instructions
+
 - Follow [these instructions](https://forum.openwrt.org/viewtopic.php?id=53014) - [this image](https://github.com/wingspinner/HooToo-Tripmate-HT-TM02-OpenWRT/blob/master/ramips_openwrt/openwrt-ramips-rt305x-ht-tm02-squashfs-factory-r44945-ws.bin) seems to work well.
 - Upgrade via LUCI web interface to [this 15.05.1 image](https://downloads.openwrt.org/chaos_calmer/15.05.1/ramips/rt305x/openwrt-15.05.1-ramips-rt305x-ht-tm02-squashfs-sysupgrade.bin).
 - Remove unneeded ppp packages (this is a writable install):
@@ -37,6 +38,19 @@
 
 - Finally, we can set up Samba and MiniDLNA to use the auto-mounted USB drive. 
 These are automatically discoverable via mDNS.
-- **TODO**
-  - HTTP server that can coexist with LUCI - might not be necessary for documents because we have Samba
-  - other services - difficult on this platform with only 600kB of flash left
+
+# Notes
+
+- Key differences from stock firmware:
+  - configurable/extensible
+  - can ssh into the device
+  - open-source
+
+- Gargoyle works but there won't be enough space to install any interesting plugins. 
+- LEDE does not work (not enough RAM or flash).
+
+# TODO
+
+- HTTP server that can coexist with LUCI - might not be necessary for documents because we have Samba
+- other services - difficult on this platform with only 600kB of flash left - consider removing LUCI to free up space
+
