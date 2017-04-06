@@ -1,4 +1,4 @@
-- Note: Gargoyle works but there won't be enough space to install any interesting plugins.
+- Note: Gargoyle works but there won't be enough space to install any interesting plugins. LEDE does not work (not enough RAM or flash).
 - Follow [these instructions](https://forum.openwrt.org/viewtopic.php?id=53014) - [this image](https://github.com/wingspinner/HooToo-Tripmate-HT-TM02-OpenWRT/blob/master/ramips_openwrt/openwrt-ramips-rt305x-ht-tm02-squashfs-factory-r44945-ws.bin) seems to work well.
 - Upgrade via LUCI web interface to [this 15.05.1 image](https://downloads.openwrt.org/chaos_calmer/15.05.1/ramips/rt305x/openwrt-15.05.1-ramips-rt305x-ht-tm02-squashfs-sysupgrade.bin).
 - Remove unneeded ppp packages (this is a writable install):
