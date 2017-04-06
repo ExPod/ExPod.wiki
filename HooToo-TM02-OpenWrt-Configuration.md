@@ -48,6 +48,7 @@ These are automatically discoverable via mDNS.
 
 - Gargoyle works but there won't be enough space to install any interesting plugins. 
 - LEDE does not work (not enough RAM or flash).
+- If necessary, [use TFTP in failsafe mode](https://github.com/wingspinner/HooToo-Tripmate-HT-TM02-OpenWRT/issues/13).
 
 # TODO
 
